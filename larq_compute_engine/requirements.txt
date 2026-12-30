@@ -113,7 +113,7 @@ protobuf==4.25.3
     #   tensorflow-metadata
 psutil==5.9.8
     # via tensorflow-datasets
-pyarrow==23.0.1
+pyarrow==26.0.1
     # via tensorflow-datasets
 pygments==2.20.0
     # via
